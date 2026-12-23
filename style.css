@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #eafafa;
+    color: #073b50;
+}
+
+/* Navigation */
+header {
+    background: #064b60;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #38e4e5;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38e4e5;
+}
+
+/* Home */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    background: linear-gradient(120deg, #064b60, #087e91);
+    color: white;
+}
+
+.home-content h3 {
+    font-size: 25px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    color: #38e4e5;
+    margin: 15px 0;
+}
+
+.home-content h2 {
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #38e4e5;
+    color: #064b60;
+    padding: 13px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section:not(.home) {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h1 {
+    color: #087e91;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+    line-height: 1.8;
+}
+
+.card h2 {
+    color: #087e91;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skills div {
+    background: #064b60;
+    color: white;
+    padding: 18px 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skills div:hover {
+    background: #08a6b3;
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background: #064b60;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    section:not(.home) {
+        padding: 45px 6%;
+    }
+}
